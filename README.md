@@ -59,4 +59,4 @@ Bu sayede ikili dosyalar güvenle iletilir ve ayrıştırma TCP parçalanmaları
 ## Geliştirme Önerileri
 - İstemci kimliği (takma ad) eklenip mesajlara dahil edilebilir.
 - Basit bir GUI eklenebilir.
-- Şifreli (TLS) iletişim ve kimlik doğrulama eklenebilir.
+- Şifreli (TLS) iletişim ve kimlik doğrulama eklenebilir..
